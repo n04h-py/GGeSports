@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comunidad | GG Esports</title>
+  <meta name="description" content="Ranking de jugadores, mejores jugadas, clips destacados y retos semanales de la comunidad GG Esports.">
+  <link rel="canonical" href="https://ggsesports.netlify.app/comunidad">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GG Esports">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Comunidad | GG Esports">
+  <meta property="og:description" content="Ranking de jugadores, mejores jugadas, clips destacados y retos semanales de la comunidad GG Esports.">
+  <meta property="og:url" content="https://ggsesports.netlify.app/comunidad">
+  <meta property="og:image" content="https://ggsesports.netlify.app/img/og-gg-esports.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de GG Esports">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header" id="cabecera">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html" aria-label="GG Esports, ir al inicio">
+        <img class="site-header__logo-img" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254">
+      </a>
+      <button class="site-header__burger" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+        <li><a href="index.html" class="site-nav__link">Inicio</a></li>
+        <li><a href="reservas.html#reserva" class="site-nav__link">Reservar</a></li>
+        <li><a href="torneos.html" class="site-nav__link">Eventos</a></li>
+        <li><a href="comunidad.html" aria-current="page" class="site-nav__link site-nav__link--active">Comunidad</a></li>
+        <li><a href="contacto.html" class="site-nav__link">Contacto</a></li>
+        </ul>
+        <div class="site-nav__actions">
+          <a class="btn btn--outline btn--small" href="login.html">Iniciar sesión</a>
+          <a class="btn btn--small" href="registro.html">Registrarse</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--photo hero--comunidad">
+      <div class="container hero__inner">
+        <span class="badge">Comunidad GG Esports</span>
+        <h1 class="hero__title">Donde los gamers se convierten en <span class="hero__accent">leyenda</span></h1>
+        <p class="hero__text">Ranking de jugadores, mejores jugadas, clips destacados, retos semanales y momentos épicos de la comunidad GG.</p>
+        <div class="btn-group">
+          <a class="btn" href="#ranking">Ver ranking</a>
+          <a class="btn btn--outline" href="#jugadas">Mejores jugadas</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">La comunidad en números</h2>
+          <p class="section__lead">GG Esports no es solo un sitio para jugar: es una comunidad activa donde competir, mejorar y compartir la pasión gamer.</p>
+        </div>
+        <div class="grid grid--4">
+          <div class="stat">
+            <strong class="stat__value">+500</strong>
+            <span class="stat__label">jugadores activos</span>
+          </div>
+          <div class="stat">
+            <strong class="stat__value">10+</strong>
+            <span class="stat__label">torneos al mes</span>
+          </div>
+          <div class="stat">
+            <strong class="stat__value">250</strong>
+            <span class="stat__label">clips compartidos</span>
+          </div>
+          <div class="stat">
+            <strong class="stat__value">4.9/5</strong>
+            <span class="stat__label">valoración media</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="ranking">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Top 5 jugadores del mes</h2>
+          <p class="section__lead">Ranking mensual basado en torneos, victorias, asistencia y jugadas destacadas.</p>
+        </div>
+        <div class="rank-layout">
+          <div class="data-table data-table--light">
+            <table class="data-table__table">
+              <caption class="visually-hidden">Top 5 jugadores del mes</caption>
+              <thead>
+                <tr><th class="data-table__head" scope="col">Posición</th><th class="data-table__head" scope="col">Jugador</th><th class="data-table__head" scope="col">Juego</th><th class="data-table__head" scope="col">Puntos</th></tr>
+              </thead>
+              <tbody>
+                    <tr>
+                      <td class="data-table__cell rank rank--gold">#1</td>
+                      <td class="data-table__cell"><div class="player"><span class="player__avatar" aria-hidden="true">AX</span> <a class="player__link" href="jugadores/alexr.html">AlexR</a></div></td>
+                      <td class="data-table__cell">Valorant</td>
+                      <td class="data-table__cell">1280</td>
+                    </tr>
+                    <tr>
+                      <td class="data-table__cell rank">#2</td>
+                      <td class="data-table__cell"><div class="player"><span class="player__avatar" aria-hidden="true">MK</span> <a class="player__link" href="jugadores/mako.html">Mako</a></div></td>
+                      <td class="data-table__cell">League of Legends</td>
+                      <td class="data-table__cell">1195</td>
+                    </tr>
+                    <tr>
+                      <td class="data-table__cell rank">#3</td>
+                      <td class="data-table__cell"><div class="player"><span class="player__avatar" aria-hidden="true">NY</span> <a class="player__link" href="jugadores/naya.html">Naya</a></div></td>
+                      <td class="data-table__cell">EA FC</td>
+                      <td class="data-table__cell">1140</td>
+                    </tr>
+                    <tr>
+                      <td class="data-table__cell rank">#4</td>
+                      <td class="data-table__cell"><div class="player"><span class="player__avatar" aria-hidden="true">DR</span> <a class="player__link" href="jugadores/dariox.html">DarioX</a></div></td>
+                      <td class="data-table__cell">Fortnite</td>
+                      <td class="data-table__cell">1085</td>
+                    </tr>
+                    <tr>
+                      <td class="data-table__cell rank">#5</td>
+                      <td class="data-table__cell"><div class="player"><span class="player__avatar" aria-hidden="true">LN</span> <a class="player__link" href="jugadores/lunagg.html">LunaGG</a></div></td>
+                      <td class="data-table__cell">Counter-Strike</td>
+                      <td class="data-table__cell">1040</td>
+                    </tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="mvp-card">
+            <p class="mvp-card__icon" aria-hidden="true"><i class="fa-solid fa-crown"></i></p>
+            <h3 class="mvp-card__title">MVP del mes</h3>
+            <p class="mvp-card__text"><strong>AlexR</strong> se lleva el MVP por su clutch 1vs4 en Valorant y su racha de 7 victorias consecutivas.</p>
+            <a class="btn" href="jugadores/alexr.html">Ver jugada</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="jugadas">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Top 5 mejores jugadas</h2>
+          <p class="section__lead">Los clips más épicos de la semana: clutchs, remontadas y momentos que levantaron la sala.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="play-card">
+            <div class="play-card__thumb">
+              <img class="play-card__img" src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=900&q=80" alt="Jugador de Valorant celebrando una victoria" width="900" height="506" loading="lazy">
+              <span class="play-card__icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <button class="play-card__button" type="button" data-video="video/alexr.mp4" data-poster="img/poster-alexr.jpg" aria-label="Ver la jugada: Clutch 1vs4 de AlexR"></button>
+            </div>
+            <div class="play-card__body">
+              <span class="tag">#1 Valorant</span>
+              <h3 class="play-card__title">Clutch 1vs4 de AlexR</h3>
+              <p class="play-card__text">Una defensa imposible que terminó en victoria y gritos en toda la sala.</p>
+            </div>
+          </article>
+          <article class="play-card">
+            <div class="play-card__thumb">
+              <img class="play-card__img" src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=900&q=80" alt="Equipo de League of Legends en plena partida" width="900" height="506" loading="lazy">
+              <span class="play-card__icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <button class="play-card__button" type="button" data-video="video/mako.mp4" data-poster="img/poster-mako.jpg" aria-label="Ver la jugada: Teamfight perfecta"></button>
+            </div>
+            <div class="play-card__body">
+              <span class="tag">#2 LoL</span>
+              <h3 class="play-card__title">Teamfight perfecta</h3>
+              <p class="play-card__text">Mako lideró una pelea 5vs5 que cambió la partida por completo.</p>
+            </div>
+          </article>
+          <article class="play-card">
+            <div class="play-card__thumb">
+              <img class="play-card__img" src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=900&q=80" alt="Mando de consola durante un partido de fútbol" width="900" height="506" loading="lazy">
+              <span class="play-card__icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <button class="play-card__button" type="button" data-video="video/naya.mp4" data-poster="img/poster-naya.jpg" aria-label="Ver la jugada: Gol en el minuto 90"></button>
+            </div>
+            <div class="play-card__body">
+              <span class="tag">#3 EA FC</span>
+              <h3 class="play-card__title">Gol en el minuto 90</h3>
+              <p class="play-card__text">Naya firmó una remontada épica con un golazo en el último segundo.</p>
+            </div>
+          </article>
+          <article class="play-card">
+            <div class="play-card__thumb">
+              <img class="play-card__img" src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=900&q=80" alt="Pantalla con una partida de Fortnite" width="900" height="506" loading="lazy">
+              <span class="play-card__icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <button class="play-card__button" type="button" data-video="video/dariox.mp4" data-poster="img/poster-dariox.jpg" aria-label="Ver la jugada: Build fight imposible"></button>
+            </div>
+            <div class="play-card__body">
+              <span class="tag">#4 Fortnite</span>
+              <h3 class="play-card__title">Build fight imposible</h3>
+              <p class="play-card__text">DarioX sobrevivió con 1 de vida y se llevó la ronda.</p>
+            </div>
+          </article>
+          <article class="play-card">
+            <div class="play-card__thumb">
+              <img class="play-card__img" src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=900&q=80" alt="Jugador concentrado en una partida de Counter-Strike" width="900" height="506" loading="lazy">
+              <span class="play-card__icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <button class="play-card__button" type="button" data-video="video/lunagg.mp4" data-poster="img/poster-lunagg.jpg" aria-label="Ver la jugada: Ace en punto B"></button>
+            </div>
+            <div class="play-card__body">
+              <span class="tag">#5 CS</span>
+              <h3 class="play-card__title">Ace en punto B</h3>
+              <p class="play-card__text">LunaGG limpió el site completo y aseguró la final para su equipo.</p>
+            </div>
+          </article>
+          <article class="play-card">
+            <div class="play-card__thumb">
+              <img class="play-card__img" src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=80" alt="Zona de PCs de GG Esports durante una celebración" width="900" height="506" loading="lazy">
+              <span class="play-card__icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <button class="play-card__button" type="button" data-video="video/celebracion.mp4" data-poster="img/poster-celebracion.jpg" aria-label="Ver la jugada: Celebración GG"></button>
+            </div>
+            <div class="play-card__body">
+              <span class="tag">Bonus</span>
+              <h3 class="play-card__title">Celebración GG</h3>
+              <p class="play-card__text">El momento más viral de la semana: victoria, risas y comunidad.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--glow">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Retos activos de la comunidad</h2>
+          <p class="section__lead">Participa durante la semana y suma puntos para aparecer en el ranking mensual.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="challenge">
+            <h3 class="challenge__title">Reto clutch</h3>
+            <p class="challenge__text">Consigue una ronda ganada siendo el último jugador vivo.</p>
+            <div class="progress" role="progressbar" aria-label="Progreso del reto clutch" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress__bar progress__bar--72"></span>
+            </div>
+          </article>
+          <article class="challenge">
+            <h3 class="challenge__title">Reto squad</h3>
+            <p class="challenge__text">Ven con tu equipo completo y jugad 3 partidas seguidas.</p>
+            <div class="progress" role="progressbar" aria-label="Progreso del reto squad" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress__bar progress__bar--55"></span>
+            </div>
+          </article>
+          <article class="challenge">
+            <h3 class="challenge__title">Reto clip</h3>
+            <p class="challenge__text">Sube tu mejor jugada y etiqueta a GG Esports.</p>
+            <div class="progress" role="progressbar" aria-label="Progreso del reto clip" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+              <span class="progress__bar progress__bar--88"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Galería de la arena</h2>
+          <p class="section__lead">Algunos momentos de la comunidad GG: torneos, quedadas, partidas y celebraciones.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--large">
+            <button class="gallery__button" type="button" aria-label="Ampliar imagen: Noche de torneo"></button>
+            <img class="gallery__img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=80" alt="Sala llena durante una noche de torneo" width="1000" height="667" loading="lazy">
+            <figcaption class="gallery__caption">Noche de torneo</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="gallery__button" type="button" aria-label="Ampliar imagen: Setup GG"></button>
+            <img class="gallery__img" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80" alt="Setup gaming con iluminación azul" width="1000" height="667" loading="lazy">
+            <figcaption class="gallery__caption">Setup GG</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="gallery__button" type="button" aria-label="Ampliar imagen: Squad time"></button>
+            <img class="gallery__img" src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1000&q=80" alt="Grupo de amigos jugando juntos" width="1000" height="667" loading="lazy">
+            <figcaption class="gallery__caption">Squad time</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="gallery__button" type="button" aria-label="Ampliar imagen: Zona PC"></button>
+            <img class="gallery__img" src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1000&q=80" alt="Zona de ordenadores gaming" width="1000" height="667" loading="lazy">
+            <figcaption class="gallery__caption">Zona PC</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <button class="gallery__button" type="button" aria-label="Ampliar imagen: Comunidad"></button>
+            <img class="gallery__img" src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1000&q=80" alt="Miembros de la comunidad GG" width="1000" height="667" loading="lazy">
+            <figcaption class="gallery__caption">Comunidad</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cta section--light">
+      <div class="container">
+        <h2 class="section__title section__title--xl">¿Quieres aparecer en el próximo ranking?</h2>
+        <p class="section__lead">Reserva tu puesto, participa en torneos y comparte tus mejores jugadas con la comunidad GG.</p>
+        <a class="btn" href="reservas.html#reserva">Reservar ahora</a>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+      <button class="lightbox__close" id="lightbox-cerrar" type="button" aria-label="Cerrar imagen"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox__nav" id="lightbox-anterior" type="button" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightbox-imagen" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+        <figcaption class="lightbox__caption" id="lightbox-texto"></figcaption>
+      </figure>
+      <button class="lightbox__nav" id="lightbox-siguiente" type="button" aria-label="Imagen siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="lightbox" id="clip-modal" role="dialog" aria-modal="true" aria-label="Reproductor de jugadas">
+      <button class="lightbox__close" id="clip-cerrar" type="button" aria-label="Cerrar vídeo"><i class="fa-solid fa-xmark"></i></button>
+      <figure class="lightbox__figure">
+        <video class="lightbox__video" id="clip-video" controls autoplay playsinline></video>
+        <figcaption class="lightbox__caption" id="clip-texto"></figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="site-footer__logo" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254" loading="lazy">
+          <p>Gaming center, comunidad y torneos. Juega sin lag, compite y forma parte de GG.</p>
+        </div>
+        <nav aria-label="Navegación del pie de página">
+          <h2 class="site-footer__title">Navegación</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Inicio</a></li>
+            <li><a class="site-footer__link" href="reservas.html#reserva">Reservar</a></li>
+            <li><a class="site-footer__link" href="torneos.html">Eventos</a></li>
+            <li><a class="site-footer__link" href="comunidad.html">Comunidad</a></li>
+            <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
+            <li><a class="site-footer__link" href="login.html">Iniciar sesión</a></li>
+            <li><a class="site-footer__link" href="registro.html">Registrarse</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Contacto</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="https://wa.me/34611123456">WhatsApp: 611 123 456</a></li>
+            <li><a class="site-footer__link" href="mailto:hola@ggesports.com">hola@ggesports.com</a></li>
+            <li><address>C/ Gamer, 24 · Madrid</address></li>
+          </ul>
+        </div>
+        <nav aria-label="Información legal">
+          <h2 class="site-footer__title">Legal</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="aviso-legal.html">Aviso legal</a></li>
+            <li><a class="site-footer__link" href="privacidad.html">Política de privacidad</a></li>
+            <li><a class="site-footer__link" href="cookies.html">Política de cookies</a></li>
+            <li><a class="site-footer__link" href="terminos.html">Términos y condiciones</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__legal">GG Esports © 2026 · Gaming center, comunidad y torneos</p>
+    </div>
+  </footer>
+  <button class="to-top" id="boton-arriba" type="button" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+</html>

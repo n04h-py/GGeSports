@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | GG Esports</title>
+  <meta name="description" content="Contacta con GG Esports para resolver dudas, consultar tarifas, organizar eventos o solicitar información sobre reservas.">
+  <link rel="canonical" href="https://ggsesports.netlify.app/contacto">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GG Esports">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Contacto | GG Esports">
+  <meta property="og:description" content="Contacta con GG Esports para resolver dudas, consultar tarifas, organizar eventos o solicitar información sobre reservas.">
+  <meta property="og:url" content="https://ggsesports.netlify.app/contacto">
+  <meta property="og:image" content="https://ggsesports.netlify.app/img/og-gg-esports.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de GG Esports">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header" id="cabecera">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html" aria-label="GG Esports, ir al inicio">
+        <img class="site-header__logo-img" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254">
+      </a>
+      <button class="site-header__burger" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+        <span class="site-header__burger-line"></span>
+      </button>
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+        <li><a href="index.html" class="site-nav__link">Inicio</a></li>
+        <li><a href="reservas.html#reserva" class="site-nav__link">Reservar</a></li>
+        <li><a href="torneos.html" class="site-nav__link">Eventos</a></li>
+        <li><a href="comunidad.html" class="site-nav__link">Comunidad</a></li>
+        <li><a href="contacto.html" aria-current="page" class="site-nav__link site-nav__link--active">Contacto</a></li>
+        </ul>
+        <div class="site-nav__actions">
+          <a class="btn btn--outline btn--small" href="login.html">Iniciar sesión</a>
+          <a class="btn btn--small" href="registro.html">Registrarse</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero hero--photo hero--contacto">
+      <div class="container hero__inner">
+        <span class="badge">Contacto GG Esports</span>
+        <h1 class="hero__title">¿Hablamos antes de entrar en la <span class="hero__accent">arena?</span></h1>
+        <p class="hero__text">Escríbenos para reservar, preguntar por tarifas, apuntarte a torneos o resolver cualquier duda. Te responderemos lo antes posible.</p>
+        <div class="btn-group">
+          <a class="btn" href="#formulario">Enviar mensaje</a>
+          <a class="btn btn--outline" href="reservas.html#reserva">Reservar ahora</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="formulario">
+      <div class="container split split--aside">
+        <div class="info-box">
+          <h2 class="info-box__title">Contacto rápido, respuesta <span class="section__accent">clara</span></h2>
+          <p class="info-box__text">No queremos que pierdas tiempo buscando información. Cuéntanos qué necesitas y te ayudamos a elegir la mejor opción para jugar, reservar sala o participar en torneos.</p>
+          <ol class="steps">
+            <li class="step">
+              <h3 class="step__title">1. Nos escribes</h3>
+              <p class="step__text">Rellena el formulario con tu duda o reserva.</p>
+            </li>
+            <li class="step">
+              <h3 class="step__title">2. Revisamos disponibilidad</h3>
+              <p class="step__text">Comprobamos horarios, puestos, salas o torneos.</p>
+            </li>
+            <li class="step">
+              <h3 class="step__title">3. Te confirmamos</h3>
+              <p class="step__text">Recibes respuesta con los próximos pasos para venir a jugar.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="form" id="form-contacto">
+          <h2 class="form__title">Formulario de contacto</h2>
+          <p class="form__intro">Déjanos tus datos y te contestamos pronto.</p>
+          <form class="form__body" action="#" method="post" novalidate data-exito="¡Mensaje enviado! Te responderemos lo antes posible.">
+              <div class="form__field">
+                <label class="form__label" for="con-nombre">Nombre</label>
+                <input class="form__control" type="text" id="con-nombre" name="con-nombre" placeholder="Tu nombre" autocomplete="name" required>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="con-email">Email</label>
+                <input class="form__control" type="email" id="con-email" name="con-email" placeholder="tu@email.com" autocomplete="email" required>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="con-telefono">Teléfono</label>
+                <input class="form__control" type="tel" id="con-telefono" name="con-telefono" placeholder="Tu teléfono" autocomplete="tel">
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="con-motivo">Motivo</label>
+                <select class="form__control" id="con-motivo" name="con-motivo" required>
+                <option value="">Elige una opción</option>
+                <option>Reservar ordenadores</option>
+                <option>Reservar consolas</option>
+                <option>Reservar sala</option>
+                <option>Apuntarme a torneo</option>
+                <option>Packs de grupo</option>
+                <option>Membresías</option>
+                <option>Otra consulta</option>
+              </select>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__label" for="con-mensaje">Mensaje</label>
+                <textarea class="form__control form__control--area" id="con-mensaje" name="con-mensaje" placeholder="Cuéntanos qué necesitas"></textarea>
+                <p class="form__error"></p>
+              </div>
+              <div class="form__field">
+                <label class="form__option"><input class="form__check" type="checkbox" id="con-acepto" name="con-acepto" required> Acepto que me respondáis por email o teléfono</label>
+                <p class="form__error"></p>
+              </div>
+            <button class="btn btn--block" type="submit">Enviar mensaje</button>
+            <p class="form__success" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">También puedes contactarnos así</h2>
+          <p class="section__lead">Elige la forma que te resulte más cómoda.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="method">
+            <p class="method__icon" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></p>
+            <h3 class="method__title">WhatsApp</h3>
+            <p class="method__text">Para reservas rápidas o dudas directas.</p>
+            <a class="method__link" href="https://wa.me/34611123456">611 123 456</a>
+          </article>
+          <article class="method">
+            <p class="method__icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></p>
+            <h3 class="method__title">Email</h3>
+            <p class="method__text">Para consultas, eventos o colaboraciones.</p>
+            <a class="method__link" href="mailto:hola@ggesports.com">hola@ggesports.com</a>
+          </article>
+          <article class="method">
+            <p class="method__icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></p>
+            <h3 class="method__title">Dirección</h3>
+            <p class="method__text">Ven a la arena y vive la experiencia.</p>
+            <address class="method__link">C/ Gamer, 24 · Madrid</address>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cta">
+      <div class="container">
+        <h2 class="section__title section__title--xl">¿Ya sabes qué quieres reservar?</h2>
+        <p class="section__lead">Elige tu experiencia y asegura tu puesto en GG Esports.</p>
+        <a class="btn" href="reservas.html#reserva">Ir a reservas</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img class="site-footer__logo" src="img/logo-gg-esports.png" alt="GG Esports" width="304" height="254" loading="lazy">
+          <p>Gaming center, comunidad y torneos. Juega sin lag, compite y forma parte de GG.</p>
+        </div>
+        <nav aria-label="Navegación del pie de página">
+          <h2 class="site-footer__title">Navegación</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Inicio</a></li>
+            <li><a class="site-footer__link" href="reservas.html#reserva">Reservar</a></li>
+            <li><a class="site-footer__link" href="torneos.html">Eventos</a></li>
+            <li><a class="site-footer__link" href="comunidad.html">Comunidad</a></li>
+            <li><a class="site-footer__link" href="contacto.html">Contacto</a></li>
+            <li><a class="site-footer__link" href="login.html">Iniciar sesión</a></li>
+            <li><a class="site-footer__link" href="registro.html">Registrarse</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Contacto</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="https://wa.me/34611123456">WhatsApp: 611 123 456</a></li>
+            <li><a class="site-footer__link" href="mailto:hola@ggesports.com">hola@ggesports.com</a></li>
+            <li><address>C/ Gamer, 24 · Madrid</address></li>
+          </ul>
+        </div>
+        <nav aria-label="Información legal">
+          <h2 class="site-footer__title">Legal</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="aviso-legal.html">Aviso legal</a></li>
+            <li><a class="site-footer__link" href="privacidad.html">Política de privacidad</a></li>
+            <li><a class="site-footer__link" href="cookies.html">Política de cookies</a></li>
+            <li><a class="site-footer__link" href="terminos.html">Términos y condiciones</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="site-footer__legal">GG Esports © 2026 · Gaming center, comunidad y torneos</p>
+    </div>
+  </footer>
+  <button class="to-top" id="boton-arriba" type="button" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+</body>
+</html>
